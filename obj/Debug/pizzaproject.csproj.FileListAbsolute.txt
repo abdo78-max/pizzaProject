@@ -1,0 +1,11 @@
+G:\pizzaproject\bin\Debug\pizzaproject.exe.config
+G:\pizzaproject\bin\Debug\pizzaproject.exe
+G:\pizzaproject\bin\Debug\pizzaproject.pdb
+G:\pizzaproject\obj\Debug\pizzaproject.csproj.AssemblyReference.cache
+G:\pizzaproject\obj\Debug\pizzaproject.mainMenu.resources
+G:\pizzaproject\obj\Debug\pizzaproject.Properties.Resources.resources
+G:\pizzaproject\obj\Debug\pizzaproject.csproj.GenerateResource.cache
+G:\pizzaproject\obj\Debug\pizzaproject.csproj.CoreCompileInputs.cache
+G:\pizzaproject\obj\Debug\pizzaproject.exe
+G:\pizzaproject\obj\Debug\pizzaproject.pdb
+G:\pizzaproject\obj\Debug\pizzaproject.FrmOrder.resources
