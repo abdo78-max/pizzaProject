@@ -100,7 +100,7 @@
             this.rblarge.Size = new System.Drawing.Size(77, 29);
             this.rblarge.TabIndex = 2;
             this.rblarge.TabStop = true;
-            this.rblarge.Tag = "30";
+            this.rblarge.Tag = "40";
             this.rblarge.Text = "large";
             this.rblarge.UseVisualStyleBackColor = true;
             this.rblarge.CheckedChanged += new System.EventHandler(this.rblarge_CheckedChanged);
@@ -113,7 +113,7 @@
             this.rbmedium.Size = new System.Drawing.Size(106, 29);
             this.rbmedium.TabIndex = 1;
             this.rbmedium.TabStop = true;
-            this.rbmedium.Tag = "20";
+            this.rbmedium.Tag = "30";
             this.rbmedium.Text = "medium";
             this.rbmedium.UseVisualStyleBackColor = true;
             this.rbmedium.CheckedChanged += new System.EventHandler(this.rbmedium_CheckedChanged);
@@ -126,7 +126,7 @@
             this.rbSmall.Size = new System.Drawing.Size(78, 29);
             this.rbSmall.TabIndex = 0;
             this.rbSmall.TabStop = true;
-            this.rbSmall.Tag = "10";
+            this.rbSmall.Tag = "20";
             this.rbSmall.Text = "small";
             this.rbSmall.UseVisualStyleBackColor = true;
             this.rbSmall.CheckedChanged += new System.EventHandler(this.rbSmall_CheckedChanged);

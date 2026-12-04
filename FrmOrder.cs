@@ -80,15 +80,19 @@ namespace pizzaproject
         private float calculateTotalPrice()
         {
             return updateSizePrice() + updateCrustPrice() + updateToppingsPrice();  
-        }  
+        }
+        private void updateTotalPrice()
+        {
+            lbTotalPrice.Text= calculateTotalPrice().ToString("0.00");
+        }
         private void lbSizeChanged(string size)
         {
             lbSize.Text = size;
         }
-        private void lbpriceChanged(double price)
-        {
-            lbTotalPrice.Text = price.ToString("0.00");
-        }
+        //private void lbpriceChanged(double price)
+        //{
+        //    lbTotalPrice.Text = price.ToString("0.00");
+        //}
         private void lbWhereToEatChanged(string whereToEat)
         {
             lbWhereToEat.Text = whereToEat;
@@ -114,35 +118,30 @@ namespace pizzaproject
         }
         private void selectedSize()
         {
-            double total = calculateTotalPrice();
+            updateTotalPrice();
             if (rbSmall.Checked)
             {
                 lbSizeChanged("Small");
-                lbpriceChanged(total);
             }
             else if (rbmedium.Checked)
             {
                 lbSizeChanged("Medium");
-                lbpriceChanged(total);
             }
             else if (rblarge.Checked)
             {
                 lbSizeChanged("Large");
-                lbpriceChanged(total);
             }
         }
         private void selectedCrust()
         {
-            double total = calculateTotalPrice();
+            updateTotalPrice();
             if (rbThinCrust.Checked)
             {
                 lbCrustTypeChanged("Thin Crust");
-                lbpriceChanged(total);
             }
             else if (rbThickCrust.Checked)
             {
                 lbCrustTypeChanged("Thick Crust");
-                lbpriceChanged(total);
             }
         }
         private void selectedWhereToEat()
@@ -177,7 +176,7 @@ namespace pizzaproject
 
         private void updateToppings()
         {
-            double total = calculateTotalPrice();
+            updateTotalPrice();
             string selectedToppings = "";
             if (chkExtraCheese.Checked)
             {
@@ -215,7 +214,6 @@ namespace pizzaproject
             {
                 lbToppings.Text = selectedToppings;
             }
-            lbpriceChanged(total);
         }
         //private void updateToppings(double price, string topping)
         //{
